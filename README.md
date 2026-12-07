@@ -9,5 +9,3 @@ https://youtu.be/i9lO5eItv_E - 실습영상 12초
 지베다 튼튼한 3단 거꾸로 접이식 자동 우산 - https://link.coupang.com/a/jgsd92RngW
 
 완전 자동 충전식 우산 3단 접이식 역방향 버튼 전동, 24골 초대형 12 - https://link.coupang.com/a/jgsMq9dCr6
-
-상세페이지 링크 file:///D:/%EA%B9%80%EC%98%88%EC%9B%90/3%EB%8B%A8%20%EA%B1%B0%EA%BE%B8%EB%A1%9C%20%EC%9A%B0%EC%82%B0_%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%80.html
