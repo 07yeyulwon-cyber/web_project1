@@ -5,3 +5,5 @@
 비를 싫어하는 사람에게 축복 : 거꾸로 우산 https://www.clien.net/service/board/use/11030307
 역발상 아이템! 거꾸로 3단 자동우산이 바꾼 일상 https://tkplay.tistory.com/7
 https://youtu.be/i9lO5eItv_E - 실습영상 12초
+지베다 튼튼한 3단 거꾸로 접이식 자동 우산 - https://link.coupang.com/a/jgsd92RngW
+완전 자동 충전식 우산 3단 접이식 역방향 버튼 전동, 24골 초대형 12 - https://link.coupang.com/a/jgsMq9dCr6
